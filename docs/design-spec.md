@@ -72,9 +72,12 @@ clean ±12 V** for the discrete stage.
 
 ## Open questions for Travis
 
-1. Which headphones will it mostly drive? (impedance + sensitivity tune
-   bias current and output current limit; architecture no longer waits
-   on this)
+1. Headphones (answered 2026-12-17): Bose QuietComfort wired, i.e.
+   general modern consumer plug-in headphones, nothing with unusual
+   impedance. Design centre is therefore low-impedance, high-sensitivity
+   loads: low noise floor and good volume-pot behaviour at the bottom
+   matter more than raw voltage swing; 0 dB gain is the everyday
+   setting, +6 dB is headroom for quieter/harder loads.
 2. Volume: analog pot only, digital/HID-reported, or both?
 3. Extras: crossfeed, bass boost, line out, gain switch? (Output-only
    scope agreed; extras are proposals, not decisions.)
