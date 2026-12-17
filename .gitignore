@@ -1,0 +1,22 @@
+# KiCad
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_pro-bak
+fp-info-cache
+_autosave-*
+*-backups/
+*.net
+*.xml
+
+# XMOS / build output
+bin/
+build/
+*.xe
+*.o
+*.d
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+*~
